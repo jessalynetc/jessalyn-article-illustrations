@@ -1,0 +1,6 @@
+interface:
+  display_name: "Jessalyn 文章插画"
+  short_description: "以个人角色和干净蜡笔线条生成留白充足的文章配图"
+  default_prompt: "Use $jessalyn-article-illustrations to 为这篇文章设计并生成一张有视觉隐喻、少文字且留白充足的正文插画。"
+policy:
+  allow_implicit_invocation: true
